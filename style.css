@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #5372f0;
+    line-height: 1.6;
+    background-color: white;
+}
+
+.container {
+    max-width: auto;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn {
+    display: flex;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #5372f0;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #3d5cd6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo img {
+    height: 40px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 30px;
+}
+
+header nav a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: black;
+}
+
+.mobile-menu-icon {
+    color: black;
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.mobile-menu-icon span {
+    width: 25px;
+    height: 3px;
+    background-color: black;
+}
+
+.hero-image-container {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    display: block;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    color: #3e5062;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: gray;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.btn-large {
+    justify-content: center;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+}
+
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    color: #3e5062;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: left;
+}
+
+.service-item .icon img {
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.service-item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.service-item p {
+    font-size: 1rem;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.link-more {
+    color: gray;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.link-more:hover {
+    text-decoration: underline;
+}
+
+.catalogue {
+    padding: 40px 0;
+    overflow: hidden;
+}
+
+.scroll-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px;
+    scrollbar-width: none;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.album-cover {
+    width: 160px;
+    height: 160px;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.album-cover:hover {
+    transform: translateY(-5px);
+}
+
+.testimonials {
+
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2rem;
+    color: #3e5062;
+    margin-bottom: 50px;
+}
+
+.testimonials-scroll {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+}
+
+.testimonials-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.card-review {
+    background: navy;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 10px 20px rgba(75, 108, 183, 0.2);
+    min-width: 100%;
+    scroll-snap-align: center;
+}
+
+.quote-icon {
+    color: white;
+    font-size: 4rem;
+    line-height: 1;
+    opacity: 0.3;
+    font-family: serif;
+}
+
+.review-text {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.reviewer {
+    margin-top: auto;
+}
+
+.reviewer .name {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.reviewer .stars {
+    color: #ffd700;
+    letter-spacing: 2px;
+}
+
+.offer-section {
+    background: linear-gradient(to bottom, #f0f4f8, #dceefb);
+    padding-top: 60px;
+    text-align: center;
+    position: relative;
+}
+
+.offer-container h2 {
+    margin-bottom: 40px;
+    color: #3e5062;
+}
+
+.offer-card {
+    background: white;
+    border: 1px solid #d1d9e6;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 0 auto 60px auto;
+    padding: 30px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.badge-promo {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background-color: #8e44ad;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.plan-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.plan-details p {
+    font-size: 0.9rem;
+    color: grey;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.disclaimer {
+    font-size: 0.75rem;
+    color: #999;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+.ocean-transition {
+    width: 100%;
+    display: block;
+    margin-bottom: -5px;
+}
+
+footer {
+    background-color: beige;
+    color: #b0b8c6;
+    padding: 60px 0 20px 0;
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.footer-grid h4 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.footer-grid ul {
+    list-style: none;
+}
+
+.footer-grid ul li {
+    margin-bottom: 10px;
+}
+
+.footer-grid a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+@media (max-width: 768px) {
+    header nav {
+        display: none;
+    }
+
+    .mobile-menu-icon {
+        display: flex;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .services-grid,
+    .testimonials-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .services-grid {
+        text-align: center;
+    }
+
+    .offer-card {
+        width: 90%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
